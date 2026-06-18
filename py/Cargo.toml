@@ -11,6 +11,6 @@ repository.workspace=true
 crate-type=["cdylib"]
 
 [dependencies]
-pyo3={version="0.22",features=["extension-module", "generate-import-lib"]}
+pyo3={version="0.29",features=["extension-module", "generate-import-lib"]}
 numpy="0.22"
 swopp3_performance_model={path="../core"}

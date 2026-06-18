@@ -12,5 +12,5 @@ crate-type=["cdylib"]
 
 [dependencies]
 pyo3={version="0.22",features=["extension-module", "generate-import-lib"]}
-numpy="0.22"
+numpy="0.29"
 swopp3_performance_model={path="../core"}

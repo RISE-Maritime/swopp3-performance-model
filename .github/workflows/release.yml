@@ -40,7 +40,7 @@ jobs:
             --manifest-path py/Cargo.toml
             --out dist
             -i python3.8 -i python3.9 -i python3.10 -i python3.11 -i python3.12 -i python3.13
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: wheels-${{ matrix.platform }}
           path: dist/*.whl
@@ -74,7 +74,7 @@ jobs:
           # Windows also produces import/def libraries.
           cp target/release/swopp3_performance_model.dll.lib out/ 2>/dev/null || true
           cp target/release/swopp3_performance_model.dll.exp out/ 2>/dev/null || true
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: ffi-${{ matrix.platform }}
           path: out/*

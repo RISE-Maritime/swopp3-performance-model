@@ -6,7 +6,8 @@
 	"image": "mcr.microsoft.com/devcontainers/rust:2-1-bookworm",
 	"features": {
 		"ghcr.io/devcontainers/features/docker-in-docker:3": {},
-		"ghcr.io/devcontainers/features/python:1": {}
+		"ghcr.io/devcontainers/features/python:1": {},
+		"ghcr.io/devcontainers-extra/features/claude-code:2": {}
 	},
 
 	// Install Python development dependencies (maturin, numpy, matplotlib).

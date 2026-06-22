@@ -39,7 +39,7 @@ motion) and the ship speed:
    apparent wind angle. The sails produce no useful thrust near head wind (below
    an onset angle) and are counted only when they *reduce* the net power demand.
 
-Net shaft power is `hull + aerodynamic + wave − sail thrust` (the sail term is
+Net shaft power is `effective + aerodynamic + wave − sail thrust` (the sail term is
 omitted in the no-propulsion variant), clamped at zero.
 
 ## Mathematical formulation

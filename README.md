@@ -45,7 +45,7 @@ library + header) and **Python bindings**.
 
 Pre-built shared libraries and Python wheels are attached to each
 [GitHub Release](../../releases) for Linux x64 and Windows x64
-(Python 3.8–3.13).
+(Python 3.8–3.13). macOS and ARM are not pre-built — build from source (below).
 
 **Python** — download the matching wheel from a release and:
 
@@ -53,8 +53,9 @@ Pre-built shared libraries and Python wheels are attached to each
 pip install swopp3_performance_model-<version>-<tag>.whl
 ```
 
-**C** — download the shared library (`.so`/`.dll`) and header from a release,
-then include the header and link (or load) the library.
+**C** — download the shared library (`libswopp3_performance_model.so` on Linux,
+`swopp3_performance_model.dll` on Windows) and the header from a release, then
+include the header and link (`-lswopp3_performance_model`) or load it at runtime.
 
 **Rust** — depend on the `core` crate directly. Pin it to a release from git:
 
@@ -125,8 +126,8 @@ In C, the caller provides input and output buffers of length `n`:
 
 ```c
 void swopp3_performance_model_predict_with_wps_batch(
-    const double *tws, const double *twa, const double *swh,
-    const double *mwa, const double *v, double *out, size_t n);
+    const double *tws_ms, const double *twa_deg, const double *swh_m,
+    const double *mwa_deg, const double *ship_speed_ms, double *out, uintptr_t n);
 ```
 
 ### Differentiable / JAX implementation

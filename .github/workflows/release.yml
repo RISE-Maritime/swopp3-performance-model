@@ -25,7 +25,7 @@ jobs:
           - platform: windows-x64
             runner: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: dtolnay/rust-toolchain@stable
       - name: Build wheels
         uses: PyO3/maturin-action@v1
@@ -57,7 +57,7 @@ jobs:
             runner: windows-latest
             lib: swopp3_performance_model.dll
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: dtolnay/rust-toolchain@stable
       - name: Install cbindgen
         run: cargo install cbindgen --locked
@@ -90,7 +90,7 @@ jobs:
           - { name: windows-x64, runner: windows-latest }
         python: ["3.8", "3.9", "3.10", "3.11", "3.12", "3.13"]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python }}
@@ -117,7 +117,7 @@ jobs:
           - { name: linux-x64, runner: ubuntu-latest }
           - { name: windows-x64, runner: windows-latest }
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

@@ -86,7 +86,8 @@ jobs:
       fail-fast: false
       matrix:
         platform:
-          - { name: linux-x64, runner: ubuntu-latest }
+          # ubuntu-latest (26.04) has no Python 3.8 or 3.9 for setup-python
+          - { name: linux-x64, runner: ubuntu-24.04 }
           - { name: windows-x64, runner: windows-latest }
         python: ["3.8", "3.9", "3.10", "3.11", "3.12", "3.13"]
     steps:

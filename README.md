@@ -61,7 +61,7 @@ include the header and link (`-lswopp3_performance_model`) or load it at runtime
 
 ```toml
 [dependencies]
-swopp3_performance_model = { git = "https://github.com/RISE-Maritime/swopp3-performance-model", tag = "v1.1.0" }
+swopp3_performance_model = { git = "https://github.com/RISE-Maritime/swopp3-performance-model", tag = "v1.1.1" }
 ```
 
 (The crate is dependency-free and contains no `unsafe` code; it can also be
